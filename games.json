@@ -1,0 +1,16 @@
+{
+  "games": [
+    {
+      "id": "oskamario",
+      "name": "OskaMario 4.0",
+      "version": "4.0",
+      "download_url": "PELIN_LATAUSOSOITE"
+    },
+    {
+      "id": "vaavehunt",
+      "name": "Vaave Hunt",
+      "version": "1.0",
+      "download_url": "PELIN_LATAUSOSOITE"
+    }
+  ]
+}
